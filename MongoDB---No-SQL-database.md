@@ -1,6 +1,6 @@
 ### MongoDB
 ```
-An open source, cross platform, document oriented database.
+An open source, cross platform, document oriented database
 ```
 ### Written in 
 ```
