@@ -8,6 +8,14 @@ According to 10gen(manufacturing company), it is high performance & scalable.
 ```
 C++
 ```
+
+### Main purpose to build
+
+```
+Scalability
+Performance
+High Availability
+```
 ### Key points
 
 ```
