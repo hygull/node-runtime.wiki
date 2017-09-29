@@ -8,3 +8,11 @@ According to 10gen(manufacturing company), it is high performance & scalable.
 ```
 C++
 ```
+### Key points
+
+```
+Develop faster
+Deploy easier
+Scale bigger
+```
+
