@@ -1,1 +1,6 @@
-### MongoDb - An open source, document oriented database
+### MongoDb
+
+An open source, cross platform, document oriented database
+
+### Written in 
+C++
